@@ -1,0 +1,67 @@
+{
+  "name": "vibelens",
+  "version": "0.1.0",
+  "description": "The X-Ray Vision for Vibe-Coded Projects — instant visual understanding of any AI-generated codebase",
+  "type": "module",
+  "bin": {
+    "vibelens": "./dist/cli/index.js"
+  },
+  "main": "./dist/cli/index.js",
+  "scripts": {
+    "build:cli": "tsc",
+    "build:ui": "cd ui && npm run build",
+    "build": "npm run build:cli && npm run build:ui",
+    "dev": "tsx src/cli/index.ts",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "vibelens",
+    "vibe-coding",
+    "code-visualization",
+    "ast",
+    "dependency-graph",
+    "react",
+    "nextjs",
+    "express",
+    "cli",
+    "developer-tools",
+    "ai",
+    "code-understanding"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vibelens/vibelens"
+  },
+  "homepage": "https://github.com/vibelens/vibelens#readme",
+  "bugs": {
+    "url": "https://github.com/vibelens/vibelens/issues"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.29.2",
+    "@babel/traverse": "^7.29.0",
+    "chalk": "^5.6.2",
+    "commander": "^12.1.0",
+    "cors": "^2.8.6",
+    "dagre": "^0.8.5",
+    "express": "^5.2.1",
+    "fast-glob": "^3.3.3",
+    "open": "^11.0.0",
+    "ora": "^9.3.0"
+  },
+  "devDependencies": {
+    "@types/babel__traverse": "^7.28.0",
+    "@types/cors": "^2.8.19",
+    "@types/dagre": "^0.7.54",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "eslint": "^10.1.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
